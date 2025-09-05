@@ -23,4 +23,9 @@ class Project extends Model
         'hourly_price',
         'hourly_rate',
     ];
+
+    public function client(): \Illuminate\Database\Eloquent\Relations\BelongsTo
+    {
+        return $this->belongsTo(Client::class);
+    }
 }
